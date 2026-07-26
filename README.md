@@ -48,6 +48,11 @@ This repository aims to:
   - Tests interactive capabilities across diverse web scenarios
   - Metrics: Task completion, action efficiency, reasoning accuracy
 
+- [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)
+  - Live-site benchmark with 283 V1/V2 everyday browser tasks
+  - Runs agents in isolated containers and captures five synchronized evidence layers
+  - Metrics: End-to-end task success with request interception and judge-based evaluation
+
 ## 🤝 Contributing
 
 We welcome contributions! Please read our [Contribution Guidelines](CONTRIBUTING.md).
